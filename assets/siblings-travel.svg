@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-labelledby="t d">
+<title id="t">三姊弟的日本旅行插畫</title><desc id="d">三位旅人站在日本海邊，遠方有紅色鳥居、城堡與山巒。</desc>
+<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#f8e8dc"/><stop offset="1" stop-color="#fff6df"/></linearGradient></defs>
+<rect width="1200" height="360" rx="28" fill="url(#sky)"/>
+<circle cx="1010" cy="76" r="39" fill="#f5c98d"/>
+<path d="M0 235 Q160 160 320 228 T650 218 T930 218 T1200 205 V360 H0Z" fill="#d9e6d7"/>
+<path d="M0 275 Q220 225 430 270 T820 260 T1200 255 V360 H0Z" fill="#b8d4cf"/>
+<path d="M0 310 Q180 290 360 315 T760 305 T1200 310 V360 H0Z" fill="#8fb9b4"/>
+<!-- torii -->
+<g transform="translate(840 130)"><path d="M-80 0 Q0 -18 80 0 L75 13 Q0 0 -75 13Z" fill="#bd6d62"/><path d="M-62 14 L-52 14 L-48 102 L-60 102Z M48 14 L60 14 L64 102 L52 102Z" fill="#bd6d62"/><path d="M-75 34 Q0 24 75 34" stroke="#bd6d62" stroke-width="8" fill="none"/></g>
+<!-- castle -->
+<g transform="translate(190 155)" fill="#fffaf1" stroke="#8d8178" stroke-width="3"><path d="M-65 82 H65 V18 H43 V0 H-43 V18 H-65Z"/><path d="M-43 18 L-25 -3 H25 L43 18 M-30 0 L-18 -18 H18 L30 0" fill="#6f8584"/><path d="M-18 82 V49 H18 V82" fill="#d9bca4"/></g>
+<!-- three siblings -->
+<g stroke="#66534b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<!-- left, glasses -->
+<g transform="translate(480 205)"><path d="M-32 48 Q-45 100 -40 132 H42 Q45 88 30 48Z" fill="#d98f88"/><circle cy="12" r="31" fill="#f2c7a9"/><path d="M-30 3 Q-28 -33 5 -27 Q32 -22 31 8 Q10 -4 -4 -15 Q-17 2 -30 3Z" fill="#58463f"/><circle cx="-11" cy="12" r="8" fill="none"/><circle cx="12" cy="12" r="8" fill="none"/><path d="M-3 12 H4" fill="none"/><path d="M-6 29 Q0 34 7 29" fill="none"/></g>
+<!-- middle sister taller -->
+<g transform="translate(600 190)"><path d="M-34 57 Q-45 105 -42 150 H43 Q45 104 32 57Z" fill="#91a9a0"/><circle cy="19" r="32" fill="#f2c7a9"/><path d="M-32 18 Q-40 -23 -7 -25 Q30 -30 34 11 L26 38 Q13 4 -5 -4 Q-18 14 -32 18Z" fill="#624b43"/><path d="M-12 23 Q0 29 12 23" fill="none"/></g>
+<!-- brother tallest -->
+<g transform="translate(730 172)"><path d="M-37 75 Q-48 120 -44 170 H45 Q49 118 36 75Z" fill="#7d9bb1"/><circle cy="35" r="33" fill="#efc3a3"/><path d="M-29 12 Q-25 -8 0 -7 Q25 -8 29 12 L23 2 H-23Z" fill="#493d38"/><path d="M-12 42 Q0 49 12 42" fill="none"/></g>
+</g>
+<g fill="#fffaf1" opacity=".8"><circle cx="85" cy="80" r="5"/><circle cx="112" cy="102" r="3"/><circle cx="1090" cy="145" r="4"/></g>
+<text x="600" y="337" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#66534b" letter-spacing="5">OUR LITTLE JAPAN JOURNEY</text>
+</svg>
